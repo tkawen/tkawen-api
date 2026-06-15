@@ -19,7 +19,7 @@ panic = "abort"
 axum = { version = "0.7", default-features = false, features = ["http1", "http2", "tokio", "macros", "query", "json"] }
 tokio = { version = "1", features = ["rt-multi-thread", "net", "macros", "signal", "time"] }
 tower = { version = "0.5", default-features = false, features = ["util"] }
-tower-http = { version = "0.6", features = ["compression-gzip", "compression-br", "set-header", "trace", "cors"] }
+tower-http = { version = "0.7", features = ["compression-gzip", "compression-br", "set-header", "trace", "cors"] }
 hyper = { version = "1", features = ["http1", "http2"] }
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
 serde = { version = "1", features = ["derive"] }
